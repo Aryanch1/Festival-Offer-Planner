@@ -7,3 +7,5 @@ Plans a festival or seasonal offer for a small shop: the offer itself shaped to 
 Use the `/festival-offer-planner` command followed by the details the skill needs, or say "Plan a festival offer for my shop" or "Diwali offer ideas for my store".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
